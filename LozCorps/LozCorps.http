@@ -1,0 +1,6 @@
+@LozCorps_HostAddress = http://localhost:5255
+
+GET {{LozCorps_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
